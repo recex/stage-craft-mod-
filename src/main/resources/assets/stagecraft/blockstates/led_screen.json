@@ -1,0 +1,28 @@
+{
+ "variants": {
+  "facing=north,hanging=true": {
+   "model": "stagecraft:block/fixture_particle"
+  },
+  "facing=north,hanging=false": {
+   "model": "stagecraft:block/fixture_particle"
+  },
+  "facing=south,hanging=true": {
+   "model": "stagecraft:block/fixture_particle"
+  },
+  "facing=south,hanging=false": {
+   "model": "stagecraft:block/fixture_particle"
+  },
+  "facing=east,hanging=true": {
+   "model": "stagecraft:block/fixture_particle"
+  },
+  "facing=east,hanging=false": {
+   "model": "stagecraft:block/fixture_particle"
+  },
+  "facing=west,hanging=true": {
+   "model": "stagecraft:block/fixture_particle"
+  },
+  "facing=west,hanging=false": {
+   "model": "stagecraft:block/fixture_particle"
+  }
+ }
+}

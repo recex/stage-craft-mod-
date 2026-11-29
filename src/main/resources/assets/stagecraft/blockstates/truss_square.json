@@ -1,0 +1,13 @@
+{
+ "variants": {
+  "axis=x": {
+   "model": "stagecraft:block/truss_x"
+  },
+  "axis=y": {
+   "model": "stagecraft:block/truss_y"
+  },
+  "axis=z": {
+   "model": "stagecraft:block/truss_z"
+  }
+ }
+}
