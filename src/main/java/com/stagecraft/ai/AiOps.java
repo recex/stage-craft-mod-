@@ -26,7 +26,7 @@ public final class AiOps {
         StageData d = StageData.get(level);
         Set<BlockPos> want = targets.isEmpty() ? null : new HashSet<>(targets);
         List<BlockPos> order = new ArrayList<>(d.fixtures.keySet());
-        order.sort(Comparator.comparingInt(BlockPos::getY).thenComparingInt(BlockPos::getX).thenComparingInt(BlockPos::getZ));
+        order.sort(Comparator.<BlockPos>comparingInt(BlockPos::getY).thenComparingInt(BlockPos::getX).thenComparingInt(BlockPos::getZ));
         List<ShowGenerator.Fixture> fx = new ArrayList<>();
         for (BlockPos p : order) {
             if (want != null && !want.contains(p)) continue;

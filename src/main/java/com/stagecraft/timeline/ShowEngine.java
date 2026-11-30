@@ -291,7 +291,7 @@ public final class ShowEngine {
             FixtureState st = fe.getState();
             CompoundTag snap = snapshot.get(pos); // se o cue grava estado, o efeito se move em torno dele
             if (snap != null) {
-                st = new FixtureState(fe.getType());
+                st = new FixtureState(fe.getFixtureType());
                 st.load(snap);
             }
             float[] b = new float[Param.values().length];
@@ -378,10 +378,10 @@ public final class ShowEngine {
         for (Map.Entry<BlockPos, CompoundTag> en : e.fadeTo.entrySet()) {
             FixtureBlockEntity fe = fixtureAt(level, en.getKey());
             if (fe == null) continue;
-            FixtureState from = new FixtureState(fe.getType());
+            FixtureState from = new FixtureState(fe.getFixtureType());
             CompoundTag ft = e.fadeFrom.get(en.getKey());
             if (ft != null) from.load(ft);
-            FixtureState to = new FixtureState(fe.getType());
+            FixtureState to = new FixtureState(fe.getFixtureType());
             to.load(en.getValue());
             EnumMap<Param, Float> m = out.computeIfAbsent(en.getKey(), k -> new EnumMap<>(Param.class));
             for (Param pr : Param.values()) {

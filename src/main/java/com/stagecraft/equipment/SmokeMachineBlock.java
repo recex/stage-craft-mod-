@@ -124,7 +124,7 @@ public class SmokeMachineBlock extends BaseEntityBlock {
         double push = haze ? 0.04 : 0.12;
         double spread = haze ? 0.06 : 0.03;
         for (int i = 0; i < count; i++) {
-            level.addParticle(haze ? ParticleTypes.WHITE_SMOKE : ParticleTypes.CLOUD, x, y, z,
+            level.addParticle(ParticleTypes.CLOUD, x, y, z,
                     f.getStepX() * push + (random.nextDouble() - 0.5) * spread,
                     0.005 + random.nextDouble() * 0.02,
                     f.getStepZ() * push + (random.nextDouble() - 0.5) * spread);

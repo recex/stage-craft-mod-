@@ -157,7 +157,7 @@ public class StageData extends SavedData {
     public int autoPatch() {
         int count = 0;
         List<BlockPos> order = new ArrayList<>(fixtures.keySet());
-        order.sort(Comparator.comparingInt(BlockPos::getY).thenComparingInt(BlockPos::getX).thenComparingInt(BlockPos::getZ));
+        order.sort(Comparator.<BlockPos>comparingInt(BlockPos::getY).thenComparingInt(BlockPos::getX).thenComparingInt(BlockPos::getZ));
         for (BlockPos pos : order) {
             if (patch.containsKey(pos)) continue;
             int fp = footprint(pos);

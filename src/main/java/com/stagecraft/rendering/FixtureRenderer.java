@@ -45,7 +45,7 @@ public class FixtureRenderer implements BlockEntityRenderer<FixtureBlockEntity> 
     @Override
     public void render(FixtureBlockEntity be, float pt, PoseStack ps, MultiBufferSource buffers,
                        int light, int overlay) {
-        FixtureType type = be.getType();
+        FixtureType type = be.getFixtureType();
         FixtureGeometry.Geometry g = FixtureGeometry.get(type.id());
         BlockState bs = be.getBlockState();
         if (g == null || !(bs.getBlock() instanceof FixtureBlock)) return;

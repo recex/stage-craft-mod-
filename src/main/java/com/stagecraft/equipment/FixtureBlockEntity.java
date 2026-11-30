@@ -62,7 +62,7 @@ public class FixtureBlockEntity extends BlockEntity {
         }
     }
 
-    public FixtureType getType() { return type; }
+    public FixtureType getFixtureType() { return type; }
     public FixtureState getState() { return fixture; }
 
     /** Altera o estado (use no servidor) e sincroniza com os clientes. */
