@@ -1,7 +1,7 @@
 {
   "blend": { "func": "add", "srcrgb": "srcalpha", "dstrgb": "one" },
-  "vertex": "stagecraft_pool",
-  "fragment": "stagecraft_pool",
+  "vertex": "stagecraft:stagecraft_pool",
+  "fragment": "stagecraft:stagecraft_pool",
   "attributes": [ "Position", "Color", "UV0" ],
   "samplers": [ { "name": "Sampler0" } ],
   "uniforms": [
